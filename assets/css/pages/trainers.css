@@ -1093,3 +1093,113 @@
 /* ==================================================
    TRAINERS FAQ SECTION ENDED
 ================================================== */
+
+/* ==================================================
+   FLOATING QUICK ENQUIRY BUTTON STARTED
+================================================== */
+
+.quick-enquiry-button {
+  position: fixed;
+  z-index: 9999;
+  right: 25px;
+  bottom: 25px;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: #ffbd00;
+  color: #111111;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.quick-enquiry-button:hover {
+  background: #e5a900;
+  color: #111111;
+  transform: scale(1.08);
+  box-shadow: 0 9px 24px rgba(0, 0, 0, 0.3);
+}
+
+.quick-enquiry-button svg {
+  width: 23px;
+  height: 23px;
+  stroke-width: 2.2;
+}
+
+/* Accessible Button Text */
+.quick-enquiry-button span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.quick-enquiry-button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
+
+/* Mobile Responsive Styling */
+@media (max-width: 575px) {
+  .quick-enquiry-button {
+    right: 16px;
+    bottom: 18px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .quick-enquiry-button svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .quick-enquiry-button {
+    transition: none;
+  }
+
+  .quick-enquiry-button:hover {
+    transform: none;
+  }
+}
+
+/* ==================================================
+   FLOATING QUICK ENQUIRY BUTTON ENDED
+================================================== */
+
+/* ==================================================
+   QUICK ENQUIRY BUTTON - QUESTION MARK FIX
+================================================== */
+
+.quick-enquiry-button i {
+  display: none;
+}
+
+.quick-enquiry-button::before {
+  content: "?";
+  display: block;
+  color: #111111;
+  font-family: Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
+/* ==================================================
+   QUICK ENQUIRY BUTTON FIX ENDED
+================================================== */

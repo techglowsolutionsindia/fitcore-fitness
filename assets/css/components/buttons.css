@@ -57,3 +57,87 @@
   color: var(--color-dark);
   background: var(--color-white);
 }
+
+
+/* ==================================================
+   FLOATING QUICK ENQUIRY BUTTON STARTED
+================================================== */
+
+.quick-enquiry-button {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 999;
+
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid var(--color-dark);
+  border-radius: 50%;
+
+  background: var(--color-primary);
+  color: var(--color-dark);
+
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.quick-enquiry-button:hover {
+  background: var(--color-dark);
+  color: var(--color-primary);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+}
+
+.quick-enquiry-button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* Hide Quick Enquiry Button During Contact Section */
+
+.quick-enquiry-button.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(10px);
+}
+
+/* Mobile Responsive Styling */
+@media (max-width: 600px) {
+  .quick-enquiry-button {
+    right: 16px;
+    bottom: 18px;
+    width: 52px;
+    height: 52px;
+    font-size: 1.6rem;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .quick-enquiry-button {
+    transition: none;
+  }
+
+  .quick-enquiry-button:hover {
+    transform: none;
+  }
+}
+
+/* ==================================================
+   FLOATING QUICK ENQUIRY BUTTON ENDED
+================================================== */

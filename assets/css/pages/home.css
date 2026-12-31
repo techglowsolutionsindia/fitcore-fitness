@@ -482,13 +482,13 @@
   min-height: 0;
 }
 
+
 /* ==================================================
    GYM SERVICE CARD IMAGE
 ================================================== */
 
 .services-section .service-card img {
-  height: 135px;
-
+  height: 115px;
   object-fit: cover;
 }
 
@@ -497,31 +497,28 @@
 ================================================== */
 
 .services-section .service-card .card-content {
-  padding: 20px 18px 18px;
+  padding: 15px 16px 14px;
 }
 
 .services-section .service-card .card-icon {
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
 
-  margin-top: -38px;
-  margin-bottom: 12px;
+  margin-top: -36px;
+  margin-bottom: 9px;
 
   font-size: 0.65rem;
 }
 
 .services-section .service-card h3 {
-  margin-bottom: 7px;
-
-  font-size: 1.2rem;
-
+  margin-bottom: 6px;
+  font-size: 1.15rem;
   line-height: 1.15;
 }
 
 .services-section .service-card p {
   font-size: 0.8rem;
-
-  line-height: 1.55;
+  line-height: 1.5;
 }
 
 /* ==================================================
@@ -749,9 +746,9 @@
 ================================================== */
 
 .facilities-section {
-  min-height: calc(100vh - var(--header-height));
+  min-height: auto;
 
-  padding: 14px 0 34px;
+padding: 28px 0 38px;
 
   display: flex;
   align-items: center;
@@ -829,7 +826,7 @@
   position: relative;
 
   width: 100%;
-  height: 118px;
+  height: 100px;
 
   overflow: hidden;
 }
@@ -884,9 +881,9 @@
 ================================================== */
 
 .facilities-section .facility-content {
-  min-height: 92px;
+  min-height: 0;
 
-  padding: 15px 17px 16px;
+  padding: 12px 17px 13px;
 }
 
 .facilities-section .facility-content h3 {
@@ -980,8 +977,8 @@
 ================================================== */
 
 .membership-section {
-  min-height: calc(100vh - 88px);
-  padding: 32px 0 44px;
+  min-height: auto;
+  padding: 30px 0 35px;
 
   display: flex;
   align-items: center;
@@ -1007,7 +1004,7 @@
 ================================================== */
 
 .membership-section .section-heading {
-  margin-bottom: 50px;
+  margin-bottom: 30px;
 }
 
 .membership-section .eyebrow {
@@ -1051,16 +1048,16 @@
 }
 
 /* ==================================================
-   PRICING CARD
+   PRICING CARD - BALANCED HEIGHT
 ================================================== */
 
 .pricing-card {
   position: relative;
 
   min-width: 0;
-  min-height: 410px;
+  min-height: 400px;
 
-  padding: 32px 28px 26px;
+  padding: 28px 28px 24px;
 
   display: flex;
   flex-direction: column;
@@ -1377,8 +1374,8 @@ body.modal-open {
 ================================================== */
 
 .schedule-section {
-  min-height: calc(100vh - 88px);
-  padding: 44px 0 48px;
+  min-height: auto;
+  padding: 35px 0 38px;
   display: flex;
   align-items: center;
   background: #fff;
@@ -1428,7 +1425,7 @@ body.modal-open {
 
 .schedule-table th,
 .schedule-table td {
-  padding: 18px 12px;
+  padding: 12px 12px;
   text-align: center;
   border-right: 1px solid #e1e1e1;
   border-bottom: 1px solid #e1e1e1;
@@ -1446,7 +1443,7 @@ body.modal-open {
 
 /* TABLE HEADER */
 .schedule-table thead th {
-  padding: 19px 12px;
+  padding: 15px 12px;
   background: #ffbd00;
   color: #111;
   font-weight: 700;
@@ -1475,7 +1472,7 @@ body.modal-open {
 
 /* BUTTON */
 .schedule-section .centered-action {
-  margin-top: 34px;
+   margin-top: 24px;
 }
 
 /* ==================================================
@@ -1485,7 +1482,7 @@ body.modal-open {
 @media (max-width: 991px) {
   .schedule-section {
     min-height: auto;
-    padding: 70px 0;
+    padding: 45px  0;
   }
 
   .schedule-table-wrap {
@@ -2531,3 +2528,19 @@ body.modal-open {
 }
 
 /* HERO RESPONSIVE OVERFLOW FIX ENDED */
+
+  /* ==================================================
+   SERVICES SECTION TOP SPACING
+================================================== */
+
+.services-section {
+  padding-top: 35px;
+}
+
+/* ==================================================
+   PROGRAMS SECTION TOP SPACING
+================================================== */
+
+.programs-section {
+  padding-top: 20px;
+}

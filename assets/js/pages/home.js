@@ -339,3 +339,36 @@ if (contactForm && contactSuccessMessage) {
   });
   /* Contact Form Submission Ended */
 }
+
+
+/* ==================================================
+   FLOATING QUICK ENQUIRY BUTTON VISIBILITY STARTED
+================================================== */
+
+const quickEnquiryButton = document.querySelector(
+  ".quick-enquiry-button"
+);
+
+const contactSection = document.getElementById("contact");
+
+if (quickEnquiryButton && contactSection) {
+  const contactObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        quickEnquiryButton.classList.toggle(
+          "is-hidden",
+          entry.isIntersecting
+        );
+      });
+    },
+    {
+      threshold: 0.15
+    }
+  );
+
+  contactObserver.observe(contactSection);
+}
+
+/* ==================================================
+   FLOATING QUICK ENQUIRY BUTTON VISIBILITY ENDED
+================================================== */
