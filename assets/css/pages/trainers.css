@@ -164,7 +164,7 @@
 
 @media (max-width: 600px) {
   .trainers-hero-layout {
-    min-height: 600px;
+      min-height: 0;
   }
 
   .trainers-hero-content {
