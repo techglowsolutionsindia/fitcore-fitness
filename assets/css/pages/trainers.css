@@ -4,7 +4,7 @@
 
 .trainers-hero {
   position: relative;
-  min-height: calc(100vh - 86px);
+   min-height: calc(100vh - 86px);
   padding-top: 76px;
   overflow: hidden;
   background: linear-gradient(
